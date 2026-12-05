@@ -1,4 +1,4 @@
-﻿# IEEE Frontend Assignment
+﻿# IEEE Frontend Task
 
 A static front-end project built with HTML and CSS. It brings together several common web interface components in one page, including a registration form, vehicle category cards, pricing plans, and a progress indicator.
 
